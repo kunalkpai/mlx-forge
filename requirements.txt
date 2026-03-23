@@ -1,0 +1,9 @@
+mlx
+mlx-lm
+jsonlines
+pandas
+numpy
+tqdm
+google-genai
+python-dotenv
+streamlit

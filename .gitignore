@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+build/
+dist/
+*.egg-info/
+
+# MLX & Training
+adapters/
+data/*.jsonl
+!data/train.jsonl
+!data/valid.jsonl
+
+# Environment & Secrets
+.env
+.DS_Store
+
+# Local IDE
+.vscode/
+.idea/
+
+# Documentation
+DOCS.md
+TECH_DOCS.md
